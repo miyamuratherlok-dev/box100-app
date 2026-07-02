@@ -1,0 +1,6 @@
+{
+  "name": "BOX100 - 100 Treinos Inspirados no Boxe",
+  "description": "Programa premium de condicionamento físico com 100 treinos inspirados no boxe, desafios, guias de aquecimento e alongamento.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
